@@ -20,7 +20,7 @@ const FAQ = [
   {
     keywords: ["qr", "コード", "参加", "入る", "受講"],
     q: "参加者はどうやって入る？",
-    a: "実施画面に表示される <strong>QR コード</strong> をスマホで読み取ると、自動で受講者画面が開きます。または 6桁の参加コードを直接 <code>https://3c-live-app.vercel.app/?code=XXXXXX</code> の形で開いてもOK。"
+    a: "実施画面に表示される <strong>QR コード</strong> をスマホで読み取ると、自動で受講者画面が開きます。または 6桁の参加コードを直接 <code>" + location.origin + "/?code=XXXXXX</code> の形で開いてもOK。"
   },
   {
     keywords: ["付箋", "削除", "編集", "消す"],
@@ -55,7 +55,7 @@ const FAQ = [
   {
     keywords: ["url", "アドレス", "リンク"],
     q: "全画面の URL を知りたい",
-    a: "本番URL: <code>https://3c-live-app.vercel.app/</code><br>" +
+    a: "本番URL: <code>" + location.origin + "/</code><br>" +
        "- 管理画面: <code>/admin</code>（パスワード保護）<br>" +
        "- 実施画面: <code>/host?code=XXXXXX</code><br>" +
        "- 受講者画面: <code>/?code=XXXXXX</code><br>" +

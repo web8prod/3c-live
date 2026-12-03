@@ -213,7 +213,7 @@
 
     <details class="faq">
       <summary>Q. 受講者画面の URL を直接スマホで開いてもらえる？</summary>
-      <p>A. はい。<code>https://3c-live-app.vercel.app/?code=XXXXXX</code> の <code>XXXXXX</code> 部分を 6桁コードに置き換えて共有すれば、QR を経由せずに直接アクセス可能。Slack や Chatwork で URL を送ってください。</p>
+      <p>A. はい。<code><span data-origin>https://3c-live-app.vercel.app</span>/?code=XXXXXX</code> の <code>XXXXXX</code> 部分を 6桁コードに置き換えて共有すれば、QR を経由せずに直接アクセス可能。Slack や Chatwork で URL を送ってください。</p>
     </details>
 
     <details class="faq">
@@ -275,5 +275,6 @@
 </div>
 
 <script type="module" src="/js/help-widget.js"></script>
+<script>document.querySelectorAll('[data-origin]').forEach(e => { e.textContent = location.origin; });</script>
 </body>
 </html>
