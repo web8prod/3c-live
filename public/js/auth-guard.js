@@ -20,18 +20,18 @@
     }
     .auth-card {
       background: #fff; color: #333D4A;
-      border-radius: 16px; padding: 32px; max-width: 360px; width: 100%;
+      border-radius: 0; padding: 32px; max-width: 360px; width: 100%;
       box-shadow: 0 20px 60px rgba(0,0,0,.35);
     }
     .auth-card h2 { color: #15293D; margin-bottom: 6px; font-size: 20px; }
     .auth-card p { color: #6B7783; font-size: 13px; margin-bottom: 18px; line-height: 1.6; }
     .auth-card input {
       width: 100%; padding: 12px 14px; border: 1.5px solid #E3E7EC;
-      border-radius: 10px; font-size: 16px; outline: 0; margin-bottom: 12px;
+      border-radius: 0; font-size: 16px; outline: 0; margin-bottom: 12px;
     }
     .auth-card input:focus { border-color: #009A8C; }
     .auth-card button {
-      width: 100%; padding: 12px; border: 0; border-radius: 10px;
+      width: 100%; padding: 12px; border: 0; border-radius: 0;
       background: #009A8C; color: #fff; font-weight: 700; font-size: 14px;
       cursor: pointer;
     }

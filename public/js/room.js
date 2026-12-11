@@ -175,7 +175,7 @@ function ensureModalThemeInput() {
     </label>
     <input id="modalThemeInput" type="text" maxlength="${MAX_CUSTOM_THEME_LEN}"
            placeholder="例: コスト感"
-           style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:8px;outline:0;font-size:14px;" />
+           style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:0;outline:0;font-size:14px;" />
   `;
   modalText.parentNode.insertBefore(wrap, modalText);
   modalThemeInput = wrap.querySelector("#modalThemeInput");

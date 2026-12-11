@@ -16,7 +16,7 @@ export function openPromptModal(prompt, { title = "📋 AI 分析用プロンプ
         や ChatGPT に貼り付けてください。返ってきた結果は「AIの結果」欄に貼り付けて保存すると次の工程で使えます。
       </div>
       <textarea id="promptText" readonly
-        style="width:100%;height:280px;padding:12px;border:1.5px solid var(--border);border-radius:10px;font-size:13px;line-height:1.6;font-family:'SF Mono',Menlo,monospace;resize:vertical;background:#FAFBFC;"></textarea>
+        style="width:100%;height:280px;padding:12px;border:1.5px solid var(--border);border-radius:0;font-size:13px;line-height:1.6;font-family:'SF Mono',Menlo,monospace;resize:vertical;background:#FAFBFC;"></textarea>
       <div class="modal-actions" style="margin-top:12px;justify-content:space-between;">
         <a href="https://claude.ai" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🚀 Claude.ai を開く</a>
         <div style="display:flex;gap:8px;">
