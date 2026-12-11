@@ -320,7 +320,7 @@ function openPromptModal(prompt) {
         や ChatGPT に貼り付けてください。
       </div>
       <textarea id="promptText" readonly
-        style="width:100%;height:280px;padding:12px;border:1.5px solid var(--border);border-radius:10px;font-size:13px;line-height:1.6;font-family:'SF Mono',Menlo,monospace;resize:vertical;background:#FAFBFC;"></textarea>
+        style="width:100%;height:280px;padding:12px;border:1.5px solid var(--border);border-radius:0;font-size:13px;line-height:1.6;font-family:'SF Mono',Menlo,monospace;resize:vertical;background:#FAFBFC;"></textarea>
       <div class="modal-actions" style="margin-top:12px;justify-content:space-between;">
         <a href="https://claude.ai" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
           🚀 Claude.ai を開く

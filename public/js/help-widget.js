@@ -108,7 +108,7 @@ function mountWidget() {
     .help-panel {
       position: fixed; bottom: 90px; right: 20px; z-index: 9001;
       width: min(380px, calc(100vw - 40px)); max-height: 70vh;
-      background: #fff; border-radius: 16px;
+      background: #fff; border-radius: 0;
       box-shadow: 0 12px 40px rgba(15,28,44,.25);
       display: none; flex-direction: column; overflow: hidden;
       font-family: inherit;
@@ -125,14 +125,14 @@ function mountWidget() {
     }
     .help-panel-search input {
       width: 100%; padding: 10px 12px; border: 1.5px solid #E3E7EC;
-      border-radius: 8px; font-size: 14px; outline: 0;
+      border-radius: 0; font-size: 14px; outline: 0;
     }
     .help-panel-search input:focus { border-color: var(--teal, #009A8C); }
     .help-panel-body {
       flex: 1; overflow-y: auto; padding: 8px;
     }
     .help-item {
-      padding: 10px 12px; border-radius: 8px; cursor: pointer;
+      padding: 10px 12px; border-radius: 0; cursor: pointer;
       font-size: 13px; line-height: 1.5;
       transition: background .12s;
     }
@@ -144,7 +144,7 @@ function mountWidget() {
       margin-top: 8px; padding-top: 8px; border-top: 1px dashed #E3E7EC;
     }
     .help-item .a a { color: var(--teal, #009A8C); text-decoration: underline; }
-    .help-item .a code { background: #F5F7F8; padding: 1px 5px; border-radius: 4px; font-size: 12px; }
+    .help-item .a code { background: #F5F7F8; padding: 1px 5px; border-radius: 0; font-size: 12px; }
     .help-item.open .a { display: block; }
     .help-item.open { background: #FFF7E6; }
     .help-panel-footer {
